@@ -1,0 +1,31 @@
+# Add-on Home Assistant « Domoticium 2 » (version de développement).
+# Comme l'add-on « Accès local » actuel : le code reste privé ; l'image déjà
+# construite est publiée sur ghcr.io par GitHub (.github/workflows/publier-image.yml),
+# et cette fiche est copiée dans le dépôt public hichamTa/domoticium2-addon,
+# seul endroit que Home Assistant lit. Changer `version` ici avant chaque
+# publication, et recopier la fiche.
+name: "Domoticium 2"
+version: "0.1.0"
+slug: "domoticium2"
+description: "Application Domoticium 2 servie par la machine de la maison (développement)"
+url: "https://github.com/hichamTa/domoticium2-addon"
+arch:
+  - amd64
+  - aarch64
+init: false
+image: "ghcr.io/hichamta/domoticium2"
+startup: application
+boot: auto
+# Réseau de la machine (comme l'add-on actuel) : le tunnel Cloudflare joint
+# l'application sur 127.0.0.1:8200, une adresse injoignable depuis le Wi-Fi ;
+# l'accès local par le Wi-Fi est sur le port 8201. La machine sait ainsi
+# toujours par où arrive une demande, sans se fier à ce qu'elle contient.
+host_network: true
+# Moindre privilège : seulement l'accès à Home Assistant par le Supervisor
+# (ws://supervisor/core/websocket, jeton SUPERVISOR_TOKEN donné à l'add-on).
+# Aucun autre droit sur le Supervisor tant que le code n'en a pas besoin.
+homeassistant_api: true
+options:
+  log_level: info
+schema:
+  log_level: "list(trace|debug|info|warn|error)"
