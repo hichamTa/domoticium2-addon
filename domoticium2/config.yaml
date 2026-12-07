@@ -5,7 +5,7 @@
 # seul endroit que Home Assistant lit. Changer `version` ici avant chaque
 # publication, et recopier la fiche.
 name: "Domoticium 2"
-version: "0.3.0"
+version: "0.4.0"
 slug: "domoticium2"
 description: "Application Domoticium 2 servie par la machine de la maison (développement)"
 url: "https://github.com/hichamTa/domoticium2-addon"
