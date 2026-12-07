@@ -1,0 +1,32 @@
+configuration:
+  log_level:
+    name: Log level
+    description: "\"info\" for everyday use; \"debug\" only to track down a fault."
+  coordinateur_adresse:
+    name: Network coordinator — IP address
+    description: >-
+      Only for a coordinator on the network (SLZB type). Its fixed IP address,
+      e.g. 192.168.1.50. Leave empty for a USB stick: it is found automatically.
+  zigbee_port:
+    name: Zigbee — network port
+    description: Zigbee port of the network coordinator (6638 on SLZB). Not together with "Zigbee — USB stick".
+  zigbee_type:
+    name: Zigbee — chip type
+    description: >-
+      ember for a Silicon Labs chip (EFR32), zstack for a Texas Instruments
+      chip (CC26xx), deconz, zigate or zboss for others. Required as soon as a
+      Zigbee port or USB stick is given.
+  zigbee_usb:
+    name: Zigbee — USB stick
+    description: Only if the USB stick is not recognised automatically. Not together with "Zigbee — network port".
+  thread_port:
+    name: Thread — network port
+    description: >-
+      Thread (Matter) port of the network coordinator, on a second chip (7638
+      on two-chip SLZB). Not together with "Thread — USB stick".
+  thread_vitesse:
+    name: Thread — speed
+    description: Thread chip speed, given by the maker (460800 on SLZB). Required as soon as a Thread port or USB stick is given.
+  thread_usb:
+    name: Thread — USB stick
+    description: Only if the Thread stick is not recognised automatically. Not together with "Thread — network port".

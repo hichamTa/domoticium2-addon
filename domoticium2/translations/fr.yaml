@@ -1,0 +1,42 @@
+configuration:
+  log_level:
+    name: Niveau de détail du journal
+    description: « info » convient au quotidien ; « debug » seulement pour chercher une panne.
+  coordinateur_adresse:
+    name: Coordinateur réseau — adresse IP
+    description: >-
+      Seulement pour un coordinateur branché sur le réseau (type SLZB). Son
+      adresse IP fixe, par exemple 192.168.1.50. Laisser vide pour une clé USB :
+      elle est trouvée seule.
+  zigbee_port:
+    name: Zigbee — port réseau
+    description: >-
+      Port Zigbee du coordinateur réseau (6638 sur les SLZB). Ne pas remplir
+      en même temps que « Zigbee — clé USB ».
+  zigbee_type:
+    name: Zigbee — type de puce
+    description: >-
+      ember pour une puce Silicon Labs (EFR32), zstack pour une puce Texas
+      Instruments (CC26xx), deconz, zigate ou zboss pour les autres. Obligatoire
+      dès qu'un port ou une clé USB Zigbee est donné.
+  zigbee_usb:
+    name: Zigbee — clé USB
+    description: >-
+      Seulement si la clé USB n'est pas reconnue seule. Ne pas remplir en même
+      temps que « Zigbee — port réseau ».
+  thread_port:
+    name: Thread — port réseau
+    description: >-
+      Port Thread (Matter) du coordinateur réseau, sur une deuxième puce
+      (7638 sur les SLZB à deux puces). Ne pas remplir en même temps que
+      « Thread — clé USB ».
+  thread_vitesse:
+    name: Thread — vitesse
+    description: >-
+      Vitesse de la puce Thread, donnée par le fabricant (460800 sur les SLZB).
+      Obligatoire dès qu'un port ou une clé USB Thread est donné.
+  thread_usb:
+    name: Thread — clé USB
+    description: >-
+      Seulement si la clé Thread n'est pas reconnue seule. Ne pas remplir en
+      même temps que « Thread — port réseau ».

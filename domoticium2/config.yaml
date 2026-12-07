@@ -5,7 +5,7 @@
 # seul endroit que Home Assistant lit. Changer `version` ici avant chaque
 # publication, et recopier la fiche.
 name: "Domoticium 2"
-version: "0.4.2"
+version: "0.5.0"
 slug: "domoticium2"
 description: "Application Domoticium 2 servie par la machine de la maison (développement)"
 url: "https://github.com/hichamTa/domoticium2-addon"
@@ -21,11 +21,29 @@ boot: auto
 # l'accès local par le Wi-Fi est sur le port 8201. La machine sait ainsi
 # toujours par où arrive une demande, sans se fier à ce qu'elle contient.
 host_network: true
-# Moindre privilège : seulement l'accès à Home Assistant par le Supervisor
-# (ws://supervisor/core/websocket, jeton SUPERVISOR_TOKEN donné à l'add-on).
-# Aucun autre droit sur le Supervisor tant que le code n'en a pas besoin.
+# Accès à Home Assistant par le Supervisor (ws://supervisor/core/websocket,
+# jeton SUPERVISOR_TOKEN donné à l'add-on).
 homeassistant_api: true
+# Accès au Supervisor lui-même, pour que l'add-on prépare la machine seul
+# (PLAN.md, étape 1). « manager » est le plus petit rôle qui permet de lire la
+# liste des extensions et, plus tard, de les installer et de les régler ;
+# « admin » n'est pas demandé (vérifié dans le code du Supervisor,
+# VERIFICATIONS.md §16). Pour l'instant le programme ne fait que LIRE.
+hassio_api: true
+hassio_role: manager
 options:
   log_level: info
+# Les réglages du coordinateur sont facultatifs (« ? ») : Home Assistant les
+# range sous « Afficher les options de configuration facultatives non
+# utilisées ». Laissés vides, la machine cherche seule une clé USB connue ;
+# un coordinateur réseau (type SLZB) se règle ici, à la main. Un réglage
+# incomplet ou incohérent est refusé en entier, sans arrêter l'application.
 schema:
   log_level: "list(trace|debug|info|warn|error)"
+  coordinateur_adresse: "str?"
+  zigbee_port: "port?"
+  zigbee_type: "list(ember|zstack|deconz|zigate|zboss)?"
+  zigbee_usb: "device(subsystem=tty)?"
+  thread_port: "port?"
+  thread_vitesse: "list(57600|115200|230400|460800|921600|1000000)?"
+  thread_usb: "device(subsystem=tty)?"
