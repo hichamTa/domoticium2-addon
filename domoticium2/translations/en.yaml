@@ -36,3 +36,10 @@ configuration:
       Token of the home's tunnel, created at Cloudflare by Domoticium. With it,
       the add-on starts and watches the tunnel itself (remote address of the
       home). Empty: no tunnel started by this add-on.
+  adresse_maison:
+    name: Home address
+    description: >-
+      Remote address of the home, without "https://", e.g.
+      maison-dupont.domoticium.fr. Used for the account-creation QR code on
+      the installation page. Empty: the QR code opens local access, which only
+      works on the home Wi-Fi.

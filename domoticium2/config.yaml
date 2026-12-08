@@ -5,7 +5,7 @@
 # seul endroit que Home Assistant lit. Changer `version` ici avant chaque
 # publication, et recopier la fiche.
 name: "Domoticium 2"
-version: "0.6.0"
+version: "0.7.0"
 slug: "domoticium2"
 description: "Application Domoticium 2 servie par la machine de la maison (développement)"
 url: "https://github.com/hichamTa/domoticium2-addon"
@@ -31,6 +31,17 @@ homeassistant_api: true
 # VERIFICATIONS.md §16). Pour l'instant le programme ne fait que LIRE.
 hassio_api: true
 hassio_role: manager
+# Page d'installation, ouverte dans Home Assistant (« Ouvrir l'interface web »
+# ou la barre latérale) et réservée à ses administrateurs : le Supervisor
+# refuse lui-même tout autre utilisateur (`panel_admin`). Elle écoute sur
+# 172.30.32.1:8202, l'adresse interne que le Supervisor utilise pour joindre
+# un add-on du réseau de la machine, jamais sur le Wi-Fi (VERIFICATIONS.md
+# §21).
+ingress: true
+ingress_port: 8202
+panel_icon: "mdi:home-cog"
+panel_title: "Domoticium 2"
+panel_admin: true
 options:
   log_level: info
 # Les réglages du coordinateur sont facultatifs (« ? ») : Home Assistant les
@@ -51,3 +62,6 @@ schema:
   # d'installation donné par le portail, étape 5). Vide : pas de tunnel lancé
   # par Domoticium 2. Masqué dans l'interface (« password »).
   tunnel_jeton: "password?"
+  # Adresse de la maison à distance (sans « https:// »), pour le QR code de
+  # création du compte. Vide : le QR code ouvre l'accès local (Wi-Fi).
+  adresse_maison: "str?"

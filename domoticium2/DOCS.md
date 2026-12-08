@@ -22,3 +22,17 @@ Version de développement, installée et réglée par le technicien Domoticium.
   avec le jeton, l'add-on lance et surveille lui-même le tunnel
   (`cloudflared`, version fixée et vérifiée dans l'image). Vide : aucun tunnel
   lancé par cet add-on.
+
+## Page d'installation
+
+- Ouverte depuis Home Assistant (« Ouvrir l'interface web » sur la page de
+  l'add-on, ou « Afficher dans la barre latérale »), et réservée à ses
+  administrateurs : Home Assistant refuse les autres comptes.
+- Montre où en est la machine, étape par étape (pour l'instant sans rien y
+  modifier), le QR code de création du compte du client tant qu'il n'existe
+  pas, et le Wi-Fi de la maison, qui s'y enregistre (mot de passe gardé sur la
+  machine, jamais réaffiché).
+- Option « Adresse de la maison » (onglet « Configuration ») : l'adresse à
+  distance, sans `https://`, utilisée par le QR code. Vide : le QR code ouvre
+  l'accès local, qui ne marche que sur le Wi-Fi de la maison.
+- La page n'est pas ouverte sur le Wi-Fi : seul Home Assistant y accède.
