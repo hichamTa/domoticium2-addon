@@ -5,7 +5,7 @@
 # seul endroit que Home Assistant lit. Changer `version` ici avant chaque
 # publication, et recopier la fiche.
 name: "Domoticium 2"
-version: "0.5.0"
+version: "0.6.0"
 slug: "domoticium2"
 description: "Application Domoticium 2 servie par la machine de la maison (développement)"
 url: "https://github.com/hichamTa/domoticium2-addon"
@@ -47,3 +47,7 @@ schema:
   thread_port: "port?"
   thread_vitesse: "list(57600|115200|230400|460800|921600|1000000)?"
   thread_usb: "device(subsystem=tty)?"
+  # Jeton du tunnel Cloudflare de la maison (en attendant le code
+  # d'installation donné par le portail, étape 5). Vide : pas de tunnel lancé
+  # par Domoticium 2. Masqué dans l'interface (« password »).
+  tunnel_jeton: "password?"

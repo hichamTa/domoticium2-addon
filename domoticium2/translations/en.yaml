@@ -30,3 +30,9 @@ configuration:
   thread_usb:
     name: Thread — USB stick
     description: Only if the Thread stick is not recognised automatically. Not together with "Thread — network port".
+  tunnel_jeton:
+    name: Cloudflare tunnel token
+    description: >-
+      Token of the home's tunnel, created at Cloudflare by Domoticium. With it,
+      the add-on starts and watches the tunnel itself (remote address of the
+      home). Empty: no tunnel started by this add-on.

@@ -40,3 +40,9 @@ configuration:
     description: >-
       Seulement si la clé Thread n'est pas reconnue seule. Ne pas remplir en
       même temps que « Thread — port réseau ».
+  tunnel_jeton:
+    name: Jeton du tunnel Cloudflare
+    description: >-
+      Jeton du tunnel de la maison, créé chez Cloudflare par Domoticium. Avec
+      lui, l'add-on lance et surveille lui-même le tunnel (adresse de la
+      maison à distance). Vide : aucun tunnel lancé par cet add-on.
