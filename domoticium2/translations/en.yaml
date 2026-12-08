@@ -40,6 +40,6 @@ configuration:
     name: Home address
     description: >-
       Remote address of the home, without "https://", e.g.
-      maison-dupont.domoticium.fr. Used for the account-creation QR code on
-      the installation page. Empty: the QR code opens local access, which only
-      works on the home Wi-Fi.
+      maison-dupont.domoticium.fr. Used for the account-creation link shown on
+      the installation page. Empty: the link goes through local access, which
+      only works on the home Wi-Fi.

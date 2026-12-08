@@ -5,7 +5,7 @@
 # seul endroit que Home Assistant lit. Changer `version` ici avant chaque
 # publication, et recopier la fiche.
 name: "Domoticium 2"
-version: "0.7.1"
+version: "0.7.2"
 slug: "domoticium2"
 description: "Application Domoticium 2 servie par la machine de la maison (développement)"
 url: "https://github.com/hichamTa/domoticium2-addon"
@@ -62,6 +62,6 @@ schema:
   # d'installation donné par le portail, étape 5). Vide : pas de tunnel lancé
   # par Domoticium 2. Masqué dans l'interface (« password »).
   tunnel_jeton: "password?"
-  # Adresse de la maison à distance (sans « https:// »), pour le QR code de
-  # création du compte. Vide : le QR code ouvre l'accès local (Wi-Fi).
+  # Adresse de la maison à distance (sans « https:// »), pour le lien de
+  # création du compte. Vide : le lien passe par l'accès local (Wi-Fi).
   adresse_maison: "str?"

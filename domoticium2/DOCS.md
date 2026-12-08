@@ -29,10 +29,10 @@ Version de développement, installée et réglée par le technicien Domoticium.
   l'add-on, ou « Afficher dans la barre latérale »), et réservée à ses
   administrateurs : Home Assistant refuse les autres comptes.
 - Montre où en est la machine, étape par étape (pour l'instant sans rien y
-  modifier), le QR code de création du compte du client tant qu'il n'existe
-  pas, et le Wi-Fi de la maison, qui s'y enregistre (mot de passe gardé sur la
-  machine, jamais réaffiché).
+  modifier), et, tant que le compte du client n'existe pas, le lien de
+  création à lui transmettre (provisoire : plus tard, envoyé par e-mail).
+- Aucun Wi-Fi n'y est demandé ni enregistré.
 - Option « Adresse de la maison » (onglet « Configuration ») : l'adresse à
-  distance, sans `https://`, utilisée par le QR code. Vide : le QR code ouvre
-  l'accès local, qui ne marche que sur le Wi-Fi de la maison.
+  distance, sans `https://`, utilisée par le lien de création. Vide : le lien
+  passe par l'accès local, qui ne marche que sur le Wi-Fi de la maison.
 - La page n'est pas ouverte sur le Wi-Fi : seul Home Assistant y accède.

@@ -50,6 +50,6 @@ configuration:
     name: Adresse de la maison
     description: >-
       Adresse de la maison à distance, sans « https:// », par exemple
-      maison-dupont.domoticium.fr. Sert au QR code de création du compte du
-      client, sur la page d'installation. Vide : le QR code ouvre l'accès
-      local, qui ne marche que sur le Wi-Fi de la maison.
+      maison-dupont.domoticium.fr. Sert au lien de création du compte du
+      client, montré sur la page d'installation. Vide : le lien passe par
+      l'accès local, qui ne marche que sur le Wi-Fi de la maison.
