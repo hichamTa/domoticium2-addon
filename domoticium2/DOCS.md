@@ -28,9 +28,15 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Ouverte depuis Home Assistant (« Ouvrir l'interface web » sur la page de
   l'add-on, ou « Afficher dans la barre latérale »), et réservée à ses
   administrateurs : Home Assistant refuse les autres comptes.
-- Montre où en est la machine, étape par étape (pour l'instant sans rien y
-  modifier), et, tant que le compte du client n'existe pas, le lien de
-  création à lui transmettre (provisoire : plus tard, envoyé par e-mail).
+- Montre où en est la machine, étape par étape, et, tant que le compte du
+  client n'existe pas, le lien de création à lui transmettre (provisoire :
+  plus tard, envoyé par e-mail).
+- Installation automatique, à chaque démarrage de l'add-on et par le bouton
+  « Relancer l'installation » : Mosquitto, Zigbee2MQTT, OTBR (s'il y a une
+  puce Thread), serveur Matter, leurs intégrations, le Bluetooth pour Matter,
+  et les mises à jour automatiques (seulement pour Domoticium 2). Ce qui
+  marche déjà n'est jamais changé ; une extension installée avant
+  Domoticium 2 n'est que vérifiée.
 - Aucun Wi-Fi n'y est demandé ni enregistré.
 - Option « Adresse de la maison » (onglet « Configuration ») : l'adresse à
   distance, sans `https://`, utilisée par le lien de création. Vide : le lien
