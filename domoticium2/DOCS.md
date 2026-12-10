@@ -34,6 +34,8 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Installation automatique, à chaque démarrage de l'add-on et par le bouton
   « Relancer l'installation » : Mosquitto, Zigbee2MQTT, OTBR (s'il y a une
   puce Thread), serveur Matter, leurs intégrations, le Bluetooth pour Matter,
+  l'altitude de la maison (demandée une seule fois au service public de
+  l'IGN, à partir de la position de la maison ; hors de France, laissée à 0),
   la météo Met.no (dès que la position de la maison est choisie dans Home
   Assistant), le mode de la maison (À la maison / Absent / Vacances) et les
   mises à jour automatiques (seulement pour Domoticium 2). Ce qui
