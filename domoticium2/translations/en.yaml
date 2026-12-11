@@ -6,7 +6,8 @@ configuration:
     name: Network coordinator — IP address
     description: >-
       Only for a coordinator on the network (SLZB type). Its fixed IP address,
-      e.g. 192.168.1.50. Leave empty for a USB stick: it is found automatically.
+      e.g. 192.168.1.50. Leave empty for a SONOFF Dongle Plus MG24 stick: it is
+      recognised automatically.
   zigbee_port:
     name: Zigbee — network port
     description: Zigbee port of the network coordinator (6638 on SLZB). Not together with "Zigbee — USB stick".
@@ -18,7 +19,7 @@ configuration:
       Zigbee port or USB stick is given.
   zigbee_usb:
     name: Zigbee — USB stick
-    description: Only if the USB stick is not recognised automatically. Not together with "Zigbee — network port".
+    description: Only for a stick other than the SONOFF Dongle Plus MG24 (recognised automatically) — its /dev/serial/by-id/… path, never guessed. Not together with "Zigbee — network port".
   thread_port:
     name: Thread — network port
     description: >-
@@ -29,7 +30,7 @@ configuration:
     description: Thread chip speed, given by the maker (460800 on SLZB). Required as soon as a Thread port or USB stick is given.
   thread_usb:
     name: Thread — USB stick
-    description: Only if the Thread stick is not recognised automatically. Not together with "Thread — network port".
+    description: Path /dev/serial/by-id/… of a Thread stick (none is recognised automatically). Not together with "Thread — network port".
   tunnel_jeton:
     name: Cloudflare tunnel token
     description: >-

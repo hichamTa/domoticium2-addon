@@ -6,8 +6,8 @@ configuration:
     name: Coordinateur réseau — adresse IP
     description: >-
       Seulement pour un coordinateur branché sur le réseau (type SLZB). Son
-      adresse IP fixe, par exemple 192.168.1.50. Laisser vide pour une clé USB :
-      elle est trouvée seule.
+      adresse IP fixe, par exemple 192.168.1.50. Laisser vide pour une clé
+      SONOFF Dongle Plus MG24 : elle est reconnue seule.
   zigbee_port:
     name: Zigbee — port réseau
     description: >-
@@ -22,8 +22,9 @@ configuration:
   zigbee_usb:
     name: Zigbee — clé USB
     description: >-
-      Seulement si la clé USB n'est pas reconnue seule. Ne pas remplir en même
-      temps que « Zigbee — port réseau ».
+      Seulement pour une clé autre que la SONOFF Dongle Plus MG24 (reconnue
+      seule) : son chemin /dev/serial/by-id/…, jamais deviné. Ne pas remplir
+      en même temps que « Zigbee — port réseau ».
   thread_port:
     name: Thread — port réseau
     description: >-
@@ -38,8 +39,8 @@ configuration:
   thread_usb:
     name: Thread — clé USB
     description: >-
-      Seulement si la clé Thread n'est pas reconnue seule. Ne pas remplir en
-      même temps que « Thread — port réseau ».
+      Chemin /dev/serial/by-id/… d'une clé Thread (aucune n'est reconnue
+      seule). Ne pas remplir en même temps que « Thread — port réseau ».
   tunnel_jeton:
     name: Jeton du tunnel Cloudflare
     description: >-

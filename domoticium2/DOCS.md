@@ -9,7 +9,11 @@ Version de développement, installée et réglée par le technicien Domoticium.
 
 ## Coordinateur Zigbee / Thread
 
-- **Clé USB** : rien à régler, la machine la trouve seule.
+- **Clé USB SONOFF Dongle Plus MG24** : rien à régler, l'add-on la reconnaît
+  seule (Zigbee seulement). Il écarte aussi la proposition de ZHA que Home
+  Assistant fait pour cette clé : acceptée, ZHA prendrait la clé à
+  Zigbee2MQTT. Une autre clé, ou deux clés, ne sont jamais devinées : les
+  régler dans l'onglet « Configuration ».
 - **Coordinateur réseau** (type SLZB) : onglet « Configuration », afficher les
   options facultatives, puis donner son adresse IP fixe, le port et le type de
   la puce Zigbee, et, s'il a une puce Thread, son port et sa vitesse.
@@ -33,7 +37,8 @@ Version de développement, installée et réglée par le technicien Domoticium.
   plus tard, envoyé par e-mail).
 - Installation automatique, à chaque démarrage de l'add-on et par le bouton
   « Relancer l'installation » : Mosquitto, Zigbee2MQTT, OTBR (s'il y a une
-  puce Thread), serveur Matter, leurs intégrations, le Bluetooth pour Matter,
+  puce Thread), la proposition de ZHA écartée, serveur Matter, leurs
+  intégrations, le Bluetooth pour Matter,
   l'altitude de la maison (demandée une seule fois au service public de
   l'IGN, à partir de la position de la maison ; hors de France, laissée à 0),
   la météo Met.no (dès que la position de la maison est choisie dans Home
