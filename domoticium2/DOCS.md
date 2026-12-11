@@ -25,6 +25,19 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Un réglage incomplet ou contradictoire est refusé en entier (le journal dit
   pourquoi) ; l'application continue de fonctionner.
 
+## Ajouter un appareil Zigbee
+
+- Depuis l'application (écran provisoire) : « Ouvrir l'appairage (60 s) »,
+  puis mettre l'appareil en mode appairage. L'application le suit en direct
+  (arrivé, reconnaissance, reconnu ou non pris en charge), puis propose son
+  nom et sa pièce (pièce existante ou nouvelle), écrits dans Home Assistant.
+- Tout passe par Home Assistant (intégration MQTT) : l'add-on n'a ni compte
+  ni mot de passe MQTT. Le sujet de base de Zigbee2MQTT est lu tout seul.
+- « Retirer de la maison » (appareils Zigbee) : l'appareil est d'abord prié
+  de quitter le réseau. S'il ne répond pas (à piles, endormi), l'appuyer
+  pour le réveiller et réessayer, ou le retirer quand même : il faudra alors
+  le remettre à zéro avant de le réutiliser.
+
 ## Tunnel de la maison
 
 - Onglet « Configuration », option « Jeton du tunnel Cloudflare » (masquée) :
