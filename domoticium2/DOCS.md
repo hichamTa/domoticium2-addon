@@ -17,6 +17,11 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - **Coordinateur réseau** (type SLZB) : onglet « Configuration », afficher les
   options facultatives, puis donner son adresse IP fixe, le port et le type de
   la puce Zigbee, et, s'il a une puce Thread, son port et sa vitesse.
+- **Coordinateur changé** (adresse donnée chez le client, erreur corrigée) :
+  le retaper au même endroit suffit. L'add-on le reporte seul dans
+  Zigbee2MQTT et OTBR (ceux qu'il a installés), les redémarre et vérifie
+  qu'ils repartent ; les appareils restent appairés. Une clé reconnue seule
+  n'est jamais changée seule.
 - Un réglage incomplet ou contradictoire est refusé en entier (le journal dit
   pourquoi) ; l'application continue de fonctionner.
 

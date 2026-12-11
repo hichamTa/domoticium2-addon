@@ -7,7 +7,9 @@ configuration:
     description: >-
       Seulement pour un coordinateur branché sur le réseau (type SLZB). Son
       adresse IP fixe, par exemple 192.168.1.50. Laisser vide pour une clé
-      SONOFF Dongle Plus MG24 : elle est reconnue seule.
+      SONOFF Dongle Plus MG24 : elle est reconnue seule. Un changement fait
+      ici (adresse chez le client, erreur corrigée) est reporté seul dans
+      Zigbee2MQTT et OTBR, qui redémarrent.
   zigbee_port:
     name: Zigbee — port réseau
     description: >-

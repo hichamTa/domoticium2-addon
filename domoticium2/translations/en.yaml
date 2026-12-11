@@ -7,7 +7,9 @@ configuration:
     description: >-
       Only for a coordinator on the network (SLZB type). Its fixed IP address,
       e.g. 192.168.1.50. Leave empty for a SONOFF Dongle Plus MG24 stick: it is
-      recognised automatically.
+      recognised automatically. A change made here (address at the client's
+      home, corrected mistake) is carried over to Zigbee2MQTT and OTBR, which
+      restart.
   zigbee_port:
     name: Zigbee — network port
     description: Zigbee port of the network coordinator (6638 on SLZB). Not together with "Zigbee — USB stick".
