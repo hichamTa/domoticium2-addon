@@ -38,6 +38,20 @@ Version de développement, installée et réglée par le technicien Domoticium.
   pour le réveiller et réessayer, ou le retirer quand même : il faudra alors
   le remettre à zéro avant de le réutiliser.
 
+## Ajouter un appareil Matter
+
+- Depuis l'application (écran provisoire) : « Ajouter un appareil Matter »,
+  puis le code d'appairage (11 ou 21 chiffres sous le QR code). L'appareil,
+  neuf ou remis à zéro, doit être branché près de la machine : elle le
+  cherche par Bluetooth (jusqu'à 3 minutes).
+- Appareil en Wi-Fi : l'application demande le Wi-Fi de la maison (2,4 GHz),
+  donné seulement au serveur Matter de la machine. Sans « Enregistrer pour
+  les prochains ajouts », il est retiré du serveur Matter juste après
+  l'ajout, même si l'ajout rate. Le réseau Thread est donné tout seul.
+- « Retirer de la maison » (appareils Matter) : l'appareil est prévenu s'il
+  répond ; sinon il est quand même retiré, et il faudra le remettre à zéro
+  avant de le réutiliser.
+
 ## Tunnel de la maison
 
 - Onglet « Configuration », option « Jeton du tunnel Cloudflare » (masquée) :
