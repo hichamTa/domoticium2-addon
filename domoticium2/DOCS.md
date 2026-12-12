@@ -52,6 +52,21 @@ Version de développement, installée et réglée par le technicien Domoticium.
   répond ; sinon il est quand même retiré, et il faudra le remettre à zéro
   avant de le réutiliser.
 
+## Ajouter un appareil Wi-Fi
+
+- Depuis l'application (écran provisoire) : « Chercher les appareils Wi-Fi ».
+  Home Assistant trouve seul, sur le réseau, les appareils des marques du
+  catalogue (121 marques qui marchent sans cloud : Shelly, ESPHome, WLED,
+  Nanoleaf, Hue, Sonos…, jamais Tuya). Un appareil absent de la liste
+  s'ajoute en choisissant sa marque puis son adresse.
+- Si sa notice le demande, mettez d'abord l'appareil sur le Wi-Fi avec
+  l'appli de sa marque (une seule fois). Un Shelly ou un ESPHome neuf peut
+  recevoir le Wi-Fi directement depuis l'application, par Bluetooth, près de
+  la machine : le mot de passe du Wi-Fi est retapé à chaque fois et n'est
+  gardé nulle part.
+- Les étapes et leurs textes viennent de Home Assistant. Ensuite : nom et
+  pièce de l'appareil.
+
 ## Compteur Linky (module LiXee ZLinky_TIC)
 
 - Une fois le module appairé, la machine regarde si ses mesures (index,
