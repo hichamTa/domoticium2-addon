@@ -52,6 +52,14 @@ Version de développement, installée et réglée par le technicien Domoticium.
   répond ; sinon il est quand même retiré, et il faudra le remettre à zéro
   avant de le réutiliser.
 
+## Compteur Linky (module LiXee ZLinky_TIC)
+
+- Une fois le module appairé, la machine regarde si ses mesures (index,
+  puissance, tension…) arrivent seules. Certains logiciels du module ne les
+  envoient pas : tant que c'est le cas, la machine les relit toutes les
+  minutes ; dès qu'elles arrivent seules, elle s'arrête.
+- Aucun réglage du module ni de Zigbee2MQTT n'est changé.
+
 ## Tunnel de la maison
 
 - Onglet « Configuration », option « Jeton du tunnel Cloudflare » (masquée) :
