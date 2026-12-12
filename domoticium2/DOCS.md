@@ -73,8 +73,12 @@ Version de développement, installée et réglée par le technicien Domoticium.
   « Chercher les caméras du réseau » (ONVIF) ou son adresse, avec
   l'identifiant et le mot de passe de la caméra. La machine lit la caméra
   (marque, modèle, flux principal et réduit, mouvement, zoom, micro) et
-  essaie vraiment son flux avant de proposer son nom et sa pièce. Une
-  caméra sans ONVIF s'ajoute en donnant l'adresse de son flux.
+  essaie vraiment son flux avant de proposer son nom et sa pièce.
+- Caméra sans ONVIF : la machine essaie les adresses de flux connues de 19
+  marques (ou seulement celles de la marque choisie), une connexion à la
+  fois, et s'arrête dès que le mot de passe est refusé (certaines caméras
+  verrouillent le compte après plusieurs échecs). L'adresse du flux peut
+  aussi être donnée à la main.
 - Le mot de passe de la caméra n'est gardé que sur la machine, jamais
   affiché ni écrit dans le journal ; retirer la caméra l'efface.
 - Le direct est servi par la machine elle-même (relais go2rtc, version
