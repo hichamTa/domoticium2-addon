@@ -86,8 +86,11 @@ Version de développement, installée et réglée par le technicien Domoticium.
   secours.
 - Zones masquées : peintes en noir par la machine, l'image non masquée ne
   sort jamais.
+- Photo du moment : téléchargée sur le téléphone, jamais gardée sur la
+  machine.
 - « Essai de fluidité (mire) » : image d'essai produite par la machine, sans
-  caméra, pour mesurer le direct depuis un réseau.
+  caméra, au débit d'une caméra (1920 × 1080 à 3 Mbit/s, ou 640 × 360 à
+  500 kbit/s en qualité réduite), pour mesurer le direct depuis un réseau.
 - Les caméras de Frigate déjà installé ne sont pas touchées.
 
 ## Compteur Linky (module LiXee ZLinky_TIC)
