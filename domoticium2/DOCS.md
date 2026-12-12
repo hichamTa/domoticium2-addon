@@ -67,6 +67,29 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Les étapes et leurs textes viennent de Home Assistant. Ensuite : nom et
   pièce de l'appareil.
 
+## Caméras
+
+- Depuis l'application (écran provisoire) : « Ajouter une caméra », puis
+  « Chercher les caméras du réseau » (ONVIF) ou son adresse, avec
+  l'identifiant et le mot de passe de la caméra. La machine lit la caméra
+  (marque, modèle, flux principal et réduit, mouvement, zoom, micro) et
+  essaie vraiment son flux avant de proposer son nom et sa pièce. Une
+  caméra sans ONVIF s'ajoute en donnant l'adresse de son flux.
+- Le mot de passe de la caméra n'est gardé que sur la machine, jamais
+  affiché ni écrit dans le journal ; retirer la caméra l'efface.
+- Le direct est servi par la machine elle-même (relais go2rtc, version
+  fixée et vérifiée dans l'image, lancé seulement s'il y a une caméra) : la
+  vidéo va directement de la machine à l'écran, sans serveur extérieur (le
+  STUN de Cloudflare sert seulement à trouver le chemin). Pas de relais
+  TURN : si un réseau
+  bloque le direct à distance, l'application de la marque reste l'accès de
+  secours.
+- Zones masquées : peintes en noir par la machine, l'image non masquée ne
+  sort jamais.
+- « Essai de fluidité (mire) » : image d'essai produite par la machine, sans
+  caméra, pour mesurer le direct depuis un réseau.
+- Les caméras de Frigate déjà installé ne sont pas touchées.
+
 ## Compteur Linky (module LiXee ZLinky_TIC)
 
 - Une fois le module appairé, la machine regarde si ses mesures (index,
