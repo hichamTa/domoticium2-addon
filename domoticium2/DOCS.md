@@ -83,7 +83,10 @@ Version de développement, installée et réglée par le technicien Domoticium.
   l'intégration Reolink de Home Assistant, une autre caméra ONVIF dans
   l'intégration ONVIF. La machine remplit le formulaire avec ce qu'elle sait
   déjà, puis nomme et range l'appareil comme la caméra ; ses commandes
-  (sirène, projecteur, détections…) apparaissent avec la caméra. Si Home
+  (sirène, projecteur, détections, positions enregistrées, messages
+  préenregistrés, mode jour/nuit) apparaissent avec la caméra. Les autres
+  réglages de la caméra (exposition, images par seconde…) restent dans
+  l'appli de la marque. Si Home
   Assistant refuse (compte non administrateur, services réseau coupés…), la
   raison est affichée avec un bouton pour réessayer. La machine ne coupe
   jamais le mode privé d'une caméra. Retirer la caméra retire aussi
