@@ -79,6 +79,15 @@ Version de développement, installée et réglée par le technicien Domoticium.
   fois, et s'arrête dès que le mot de passe est refusé (certaines caméras
   verrouillent le compte après plusieurs échecs). L'adresse du flux peut
   aussi être donnée à la main.
+- Commandes de la marque : une Reolink est ajoutée aussi dans
+  l'intégration Reolink de Home Assistant, une autre caméra ONVIF dans
+  l'intégration ONVIF. La machine remplit le formulaire avec ce qu'elle sait
+  déjà, puis nomme et range l'appareil comme la caméra ; ses commandes
+  (sirène, projecteur, détections…) apparaissent avec la caméra. Si Home
+  Assistant refuse (compte non administrateur, services réseau coupés…), la
+  raison est affichée avec un bouton pour réessayer. La machine ne coupe
+  jamais le mode privé d'une caméra. Retirer la caméra retire aussi
+  l'intégration que la machine a ajoutée, pas une intégration déjà là.
 - Le mot de passe de la caméra n'est gardé que sur la machine, jamais
   affiché ni écrit dans le journal ; retirer la caméra l'efface.
 - Le direct est servi par la machine elle-même (relais go2rtc, version
