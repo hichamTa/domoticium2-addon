@@ -10,11 +10,17 @@ Version de développement, installée et réglée par le technicien Domoticium.
 ## Application
 
 - Pages dessinées une par une (sur ordinateur d'abord). Déjà là :
-  **Équipements** (une ligne par pièce, état et interrupteur sur chaque
-  carte, détail de l'appareil choisi avec son dernier changement et ses 5
-  dernières activités sur 3 jours, consommation d'une prise sur 7 jours, CO₂
-  d'un capteur d'air sur 24 h). **Caméras** et **Réglages** gardent pour
-  l'instant leur écran provisoire.
+  - **Équipements** : une ligne par pièce qui coulisse sur « Toutes les
+    pièces », tous les appareils d'une pièce sur son onglet ; état et
+    interrupteur sur chaque carte ; détail fixe de l'appareil choisi
+    (dernier changement, 5 dernières activités sur 3 jours, consommation
+    d'une prise sur 7 jours, CO₂ d'un capteur d'air sur 24 h).
+  - **Caméras** : toutes les caméras en direct dès l'ouverture (qualité
+    réduite quand elles en ont une, arrêt quand l'onglet est caché) ; un
+    clic met une caméra en avant avec toutes ses fonctions (écouter, parler,
+    photo, qualité, plein écran, orientation, commandes de la marque, zones
+    masquées). Direct uniquement, aucune image enregistrée.
+- **Réglages** garde pour l'instant son écran provisoire.
 
 ## Coordinateur Zigbee / Thread
 
