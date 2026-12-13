@@ -7,6 +7,15 @@ Application Domoticium servie par la machine de la maison.
 
 Version de développement, installée et réglée par le technicien Domoticium.
 
+## Application
+
+- Pages dessinées une par une (sur ordinateur d'abord). Déjà là :
+  **Équipements** (une ligne par pièce, état et interrupteur sur chaque
+  carte, détail de l'appareil choisi avec son dernier changement et ses 5
+  dernières activités sur 3 jours, consommation d'une prise sur 7 jours, CO₂
+  d'un capteur d'air sur 24 h). **Caméras** et **Réglages** gardent pour
+  l'instant leur écran provisoire.
+
 ## Coordinateur Zigbee / Thread
 
 - **Clé USB SONOFF Dongle Plus MG24** : rien à régler, l'add-on la reconnaît
@@ -27,8 +36,8 @@ Version de développement, installée et réglée par le technicien Domoticium.
 
 ## Ajouter un appareil Zigbee
 
-- Depuis l'application (écran provisoire) : « Ouvrir l'appairage (60 s) »,
-  puis mettre l'appareil en mode appairage. L'application le suit en direct
+- Depuis la page Équipements : « Ajouter un appareil », « Zigbee » et
+  « Ouvrir l'appairage (60 s) », puis mettre l'appareil en mode appairage. L'application le suit en direct
   (arrivé, reconnaissance, reconnu ou non pris en charge), puis propose son
   nom et sa pièce (pièce existante ou nouvelle), écrits dans Home Assistant.
 - Tout passe par Home Assistant (intégration MQTT) : l'add-on n'a ni compte
@@ -40,7 +49,7 @@ Version de développement, installée et réglée par le technicien Domoticium.
 
 ## Ajouter un appareil Matter
 
-- Depuis l'application (écran provisoire) : « Ajouter un appareil Matter »,
+- Depuis la page Équipements : « Ajouter un appareil », « Matter »,
   puis le code d'appairage (11 ou 21 chiffres sous le QR code). L'appareil,
   neuf ou remis à zéro, doit être branché près de la machine : elle le
   cherche par Bluetooth (jusqu'à 3 minutes).
@@ -54,7 +63,8 @@ Version de développement, installée et réglée par le technicien Domoticium.
 
 ## Ajouter un appareil Wi-Fi
 
-- Depuis l'application (écran provisoire) : « Chercher les appareils Wi-Fi ».
+- Depuis la page Équipements : « Ajouter un appareil », « Wi-Fi local »,
+  puis « Chercher les appareils Wi-Fi ».
   Home Assistant trouve seul, sur le réseau, les appareils des marques du
   catalogue (121 marques qui marchent sans cloud : Shelly, ESPHome, WLED,
   Nanoleaf, Hue, Sonos…, jamais Tuya). Un appareil absent de la liste
@@ -69,7 +79,7 @@ Version de développement, installée et réglée par le technicien Domoticium.
 
 ## Caméras
 
-- Depuis l'application (écran provisoire) : « Ajouter une caméra », puis
+- Depuis la page Caméras (écran provisoire) : « Ajouter une caméra », puis
   « Chercher les caméras du réseau » (ONVIF, listées par modèle ; caméras en
   Wi-Fi comprises, même si la machine est branchée par câble) ou son adresse, avec
   l'identifiant et le mot de passe de la caméra. La machine lit la caméra
