@@ -106,10 +106,14 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Parler dans la caméra : à l'ajout, la machine essaie le canal de la voix
   de la caméra (sans envoyer de son) ; le bouton « Parler » n'apparaît que
   si la caméra l'accepte. Seulement par l'adresse https de la maison (le
-  navigateur refuse le micro sur l'accès local en http : bouton grisé) et
-  pas sur une caméra avec des zones masquées. Le direct ordinaire n'ouvre
-  jamais ce canal ; « Couper le micro » éteint le micro sans couper l'image,
-  et le micro s'éteint toujours en quittant la caméra.
+  navigateur refuse le micro sur l'accès local en http : bouton grisé). Le
+  direct ordinaire n'ouvre jamais ce canal ; « Couper le micro » éteint le
+  micro sans couper l'image, et le micro s'éteint toujours en quittant la
+  caméra.
+- Parler avec des zones masquées : le direct reste masqué ; une seconde
+  connexion envoie seulement la voix et ne reçoit aucune image (vérifié par
+  la machine). Seulement si la caméra accepte la voix seule, essayée à
+  l'ajout.
 - Photo du moment : téléchargée sur le téléphone, jamais gardée sur la
   machine.
 - « Essai de fluidité (mire) » : image d'essai produite par la machine, sans
