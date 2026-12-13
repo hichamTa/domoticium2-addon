@@ -110,10 +110,9 @@ Version de développement, installée et réglée par le technicien Domoticium.
   direct ordinaire n'ouvre jamais ce canal ; « Couper le micro » éteint le
   micro sans couper l'image, et le micro s'éteint toujours en quittant la
   caméra.
-- Parler avec des zones masquées : le direct reste masqué ; une seconde
-  connexion envoie seulement la voix et ne reçoit aucune image (vérifié par
-  la machine). Seulement si la caméra accepte la voix seule, essayée à
-  l'ajout.
+- Parler avec des zones masquées : comme sans masque, une seule connexion
+  à la caméra ; l'image qui arrive sur le téléphone reste celle masquée par
+  la machine.
 - Photo du moment : téléchargée sur le téléphone, jamais gardée sur la
   machine.
 - « Essai de fluidité (mire) » : image d'essai produite par la machine, sans
