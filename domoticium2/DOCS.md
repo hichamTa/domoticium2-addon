@@ -72,7 +72,7 @@ Version de développement, installée et réglée par le technicien Domoticium.
 - Depuis l'application (écran provisoire) : « Ajouter une caméra », puis
   « Chercher les caméras du réseau » (ONVIF) ou son adresse, avec
   l'identifiant et le mot de passe de la caméra. La machine lit la caméra
-  (marque, modèle, flux principal et réduit, mouvement, zoom, micro) et
+  (marque, modèle, flux principal et réduit, mouvement, zoom, micro, voix) et
   essaie vraiment son flux avant de proposer son nom et sa pièce.
 - Caméra sans ONVIF : la machine essaie les adresses de flux connues de 19
   marques (ou seulement celles de la marque choisie), une connexion à la
@@ -102,6 +102,13 @@ Version de développement, installée et réglée par le technicien Domoticium.
   secours.
 - Zones masquées : peintes en noir par la machine, l'image non masquée ne
   sort jamais.
+- Parler dans la caméra : à l'ajout, la machine essaie le canal de la voix
+  de la caméra (sans envoyer de son) ; le bouton « Parler » n'apparaît que
+  si la caméra l'accepte. Seulement par l'adresse https de la maison (le
+  navigateur refuse le micro sur l'accès local en http : bouton grisé) et
+  pas sur une caméra avec des zones masquées. Le direct ordinaire n'ouvre
+  jamais ce canal ; « Couper le micro » éteint le micro sans couper l'image,
+  et le micro s'éteint toujours en quittant la caméra.
 - Photo du moment : téléchargée sur le téléphone, jamais gardée sur la
   machine.
 - « Essai de fluidité (mire) » : image d'essai produite par la machine, sans
