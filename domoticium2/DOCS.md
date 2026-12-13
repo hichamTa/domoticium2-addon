@@ -70,7 +70,8 @@ Version de développement, installée et réglée par le technicien Domoticium.
 ## Caméras
 
 - Depuis l'application (écran provisoire) : « Ajouter une caméra », puis
-  « Chercher les caméras du réseau » (ONVIF, listées par modèle) ou son adresse, avec
+  « Chercher les caméras du réseau » (ONVIF, listées par modèle ; caméras en
+  Wi-Fi comprises, même si la machine est branchée par câble) ou son adresse, avec
   l'identifiant et le mot de passe de la caméra. La machine lit la caméra
   (marque, modèle, flux principal et réduit, mouvement, zoom, micro, voix) et
   essaie vraiment son flux avant de proposer son nom et sa pièce.
