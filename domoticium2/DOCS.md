@@ -10,6 +10,13 @@ Version de développement, installée et réglée par le technicien Domoticium.
 ## Application
 
 - Pages dessinées une par une (sur ordinateur d'abord). Déjà là :
+  - **Énergie** : consommation sur 24 heures, 7 jours, le mois ou l'année,
+    par appareil et pour toute la maison avec un module Linky ; coût selon
+    le tarif choisi (grille officielle EDF Tarif Bleu ou prix saisis),
+    budget du mois facultatif, comparaison avec l'an dernier quand les deux
+    périodes sont complètes, consommation permanente, carbone de
+    l'électricité (RTE éCO2mix, données publiques). Le tarif et le budget
+    restent sur la machine.
   - **Équipements** : une ligne par pièce qui coulisse sur « Toutes les
     pièces », tous les appareils d'une pièce sur son onglet ; état et
     interrupteur sur chaque carte ; détail fixe de l'appareil choisi
