@@ -27,6 +27,12 @@ Version de développement, installée et réglée par le technicien Domoticium.
     clic met une caméra en avant avec toutes ses fonctions (écouter, parler,
     photo, qualité, plein écran, orientation, commandes de la marque, zones
     masquées). Direct uniquement, aucune image enregistrée.
+  - **Règles** : scènes enregistrées dans Home Assistant (créer, modifier,
+    tester puis revenir comme avant, reprendre l'état actuel, lancer,
+    épingler pour l'accueil, supprimer) ; un réglage fait dans Home
+    Assistant que la page ne sait pas montrer est gardé tel quel. Liste des
+    automatisations, à activer ou mettre en pause ; leur création arrive
+    dans une prochaine version.
 - **Réglages** garde pour l'instant son écran provisoire.
 
 ## Coordinateur Zigbee / Thread
