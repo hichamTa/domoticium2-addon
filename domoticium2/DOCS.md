@@ -36,8 +36,20 @@ Version de développement, installée et réglée par le technicien Domoticium.
     internes d'un appareil (verrou enfant, voyant…) ; le mode de la maison,
     les autres aides et les automatisations (actives ou en pause) se règlent
     aussi. Un réglage fait dans Home Assistant que la page ne sait pas
-    montrer est gardé tel quel. Liste des automatisations, à activer ou
-    mettre en pause ; leur création arrive dans une prochaine version.
+    montrer est gardé tel quel.
+    Automatisations enregistrées dans Home Assistant, en trois blocs :
+    **Quand** (un appareil qui change ou passe un seuil, une heure et des
+    jours, le lever ou le coucher du soleil, un appui sur une télécommande
+    Zigbee ou un bouton Matter), **Et si** (plage horaire, jours, jour ou
+    nuit, état d'un appareil, mode de la maison) et **Alors** (régler un
+    appareil comme dans une scène, toute une pièce, lancer une scène,
+    attendre). Le mode avancé ajoute plusieurs déclencheurs, la logique
+    ET / OU / NON, les groupes, Si / Sinon, Répéter, attendre un événement
+    et lancer une autre automatisation. « Tester maintenant » lance les
+    actions sans rien enregistrer ; des idées toutes prêtes servent de
+    départ. Une automatisation que la page ne sait pas relire entièrement
+    se met en pause, mais n'est jamais modifiée. Un appui de télécommande
+    Zigbee n'apparaît qu'après avoir été fait une fois.
 - **Réglages** garde pour l'instant son écran provisoire.
 
 ## Coordinateur Zigbee / Thread
