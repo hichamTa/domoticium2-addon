@@ -40,8 +40,10 @@ Version de développement, installée et réglée par le technicien Domoticium.
     Automatisations enregistrées dans Home Assistant, en trois blocs :
     **Quand** (un appareil qui change ou passe un seuil, une heure et des
     jours, le lever ou le coucher du soleil, un appui sur une télécommande
-    Zigbee ou un bouton Matter), **Et si** (plage horaire, jours, jour ou
-    nuit, état d'un appareil, mode de la maison) et **Alors** (régler un
+    Zigbee ou un bouton Matter, le début ou la fin d'une période d'un
+    calendrier), **Et si** (plage horaire, jours, jour ou nuit, état d'un
+    appareil, mode de la maison, période en cours, jour férié ou non) et
+    **Alors** (régler un
     appareil comme dans une scène, toute une pièce, lancer une scène,
     attendre). Le mode avancé ajoute plusieurs déclencheurs, la logique
     ET / OU / NON, les groupes, Si / Sinon, Répéter, attendre un événement
@@ -50,6 +52,12 @@ Version de développement, installée et réglée par le technicien Domoticium.
     départ. Une automatisation que la page ne sait pas relire entièrement
     se met en pause, mais n'est jamais modifiée. Un appui de télécommande
     Zigbee n'apparaît qu'après avoir été fait une fois.
+    **Calendriers** : un calendrier de périodes (« Vacances »…) se crée à la
+    demande dans Home Assistant (calendrier local), ses périodes se saisissent
+    en journées entières ; les jours fériés du pays réglé dans Home Assistant
+    s'ajoutent en un geste (région au choix, liste tenue à jour par Home
+    Assistant). Un agenda ajouté dans Home Assistant (Google, CalDAV…) est lu
+    seulement. Rien n'est créé tant que le client ne le demande pas.
 - **Réglages** garde pour l'instant son écran provisoire.
 
 ## Coordinateur Zigbee / Thread
