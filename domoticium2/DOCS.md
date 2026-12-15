@@ -29,10 +29,15 @@ Version de développement, installée et réglée par le technicien Domoticium.
     masquées). Direct uniquement, aucune image enregistrée.
   - **Règles** : scènes enregistrées dans Home Assistant (créer, modifier,
     tester puis revenir comme avant, reprendre l'état actuel, lancer,
-    épingler pour l'accueil, supprimer) ; un réglage fait dans Home
-    Assistant que la page ne sait pas montrer est gardé tel quel. Liste des
-    automatisations, à activer ou mettre en pause ; leur création arrive
-    dans une prochaine version.
+    épingler pour l'accueil, supprimer). Chaque appareil se règle comme dans
+    Home Assistant : luminosité, blanc et volume au curseur, toute couleur,
+    effets, oscillation et sens d'un ventilateur, source et mode son,
+    balayage d'un climatiseur. « Plus de réglages » donne les réglages
+    internes d'un appareil (verrou enfant, voyant…) ; le mode de la maison,
+    les autres aides et les automatisations (actives ou en pause) se règlent
+    aussi. Un réglage fait dans Home Assistant que la page ne sait pas
+    montrer est gardé tel quel. Liste des automatisations, à activer ou
+    mettre en pause ; leur création arrive dans une prochaine version.
 - **Réglages** garde pour l'instant son écran provisoire.
 
 ## Coordinateur Zigbee / Thread
